@@ -6,7 +6,7 @@
   "burst":               {"id":  3, "name": "burst",               "type": "numeric",    "method": "overwrite",      "higherbetter": true },
   "burstrof":            {"id": 41, "name": "burstrof",            "type": "numeric",    "method": "overwrite",      "higherbetter": true },
   "cargo":               {"id": 58, "name": "cargo",               "type": "percentage", "method": "multiplicative", "higherbetter": true },
-  "causres":             {"id": 51, "name": "explres",             "type": "percentage", "method": "additive",       "higherbetter": true },
+  "causres":             {"id": 51, "name": "causres",             "type": "percentage", "method": "additive",       "higherbetter": true },
   "chargetime":          {"id": 52, "name": "chargetime",          "type": "percentage", "method": "multiplicative", "higherbetter": false},
   "clip":                {"id":  4, "name": "clip",                "type": "percentage", "method": "multiplicative", "higherbetter": true },
   "damage":              {"id":  5, "name": "damage",              "type": "percentage", "method": "multiplicative", "higherbetter": true },
