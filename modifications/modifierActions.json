@@ -174,21 +174,21 @@
 
   "special_armour_chunky": {
     "hullboost": 0.08,
-    "thermres": -3,
-    "explres": -3,
-    "kinres": -3
+    "thermres": -0.03,
+    "explres": -0.03,
+    "kinres": -0.03
   },
   "special_armour_explosive": {
     "hullboost": -0.03,
-    "explres": 8
+    "explres": 0.08
   },
   "special_armour_kinetic": {
     "hullboost": -0.03,
-    "kinres": 8
+    "kinres": 0.08
   },
   "special_armour_thermic": {
     "hullboost": -0.03,
-    "thermres": 8
+    "thermres": 0.08
   },
   "special_auto_loader": {},
   "special_choke_canister": {},
@@ -271,21 +271,21 @@
   },
   "special_hullreinforcement_chunky": {
     "hullreinforcement": 0.1,
-    "explres": -2,
-    "thermres": -2,
-    "kinres": -2
+    "explres": -0.02,
+    "thermres": -0.02,
+    "kinres": -0.02
   },
   "special_hullreinforcement_explosive": {
     "hullreinforcement": -0.05,
-    "explres": 2
+    "explres": 0.02
   },
   "special_hullreinforcement_kinetic": {
     "hullreinforcement": -0.05,
-    "kinres": 2
+    "kinres": 0.02
   },
   "special_hullreinforcement_thermic": {
     "hullreinforcement": -0.05,
-    "thermres": 2
+    "thermres": 0.02
   },
   "special_incendiary_rounds": {
     "rof": 0.05263157894736842,
@@ -371,10 +371,10 @@
   "special_shield_efficient": {
     "power": -0.2,
     "distdraw": -0.2,
-    "thermres": -1,
+    "thermres": -0.01,
     "optmul": -0.02,
-    "kinres": -1,
-    "explres": -1
+    "kinres": -0.01,
+    "explres": -0.01
   },
   "special_shield_health": {
     "power": 0.1,
@@ -383,7 +383,7 @@
   },
   "special_shield_kinetic": {
     "optmul": -0.03,
-    "kinres": 8
+    "kinres": 0.08
   },
   "special_shield_lightweight": {
     "mass": -0.1
@@ -391,44 +391,44 @@
   "special_shield_regenerative": {
     "brokenregen": 0.15,
     "regen": 0.15,
-    "thermres": -1.5,
-    "kinres": -1.5,
-    "explres": -1.5
+    "thermres": -0.015,
+    "kinres": -0.015,
+    "explres": -0.015
   },
   "special_shield_resistive": {
-    "thermres": 3,
-    "kinres": 3,
-    "explres": 3,
+    "thermres": 0.03,
+    "kinres": 0.03,
+    "explres": 0.03,
     "power": 0.1,
     "distdraw": 0.25
   },
   "special_shield_thermic": {
     "optmul": -0.03,
-    "thermres": 8
+    "thermres": 0.08
   },
   "special_shield_toughened": {
     "integrity": 0.15
   },
   "special_shieldbooster_chunky": {
     "shieldboost": 0.05,
-    "thermres": -2,
-    "kinres": -2,
-    "explres": -2
+    "thermres": -0.02,
+    "kinres": -0.02,
+    "explres": -0.02
   },
   "special_shieldbooster_efficient": {
     "power": -0.1
   },
   "special_shieldbooster_explosive": {
     "shieldboost": -0.01,
-    "explres": 2
+    "explres": 0.02
   },
   "special_shieldbooster_kinetic": {
     "shieldboost": -0.01,
-    "kinres": 2
+    "kinres": 0.02
   },
   "special_shieldbooster_thermic": {
     "shieldboost": -0.01,
-    "thermres": 2
+    "thermres": 0.02
   },
   "special_shieldbooster_toughened": {
     "integrity": 0.15
