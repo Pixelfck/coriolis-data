@@ -1,6 +1,6 @@
 {
   "AFM_Shielded": {
-    "fdname": "AFM_Shielded",
+    "fdName": "AFM_Shielded",
     "grades": {
       "1": {
         "components": {
@@ -100,7 +100,7 @@
   },
   "Armour_Advanced": {
     "fdId": null,
-    "fdname": "Armour_Advanced",
+    "fdName": "Armour_Advanced",
     "grades": {
       "1": {
         "components": {
@@ -259,7 +259,7 @@
   },
   "Armour_Explosive": {
     "fdId": null,
-    "fdname": "Armour_Explosive",
+    "fdName": "Armour_Explosive",
     "grades": {
       "1": {
         "components": {
@@ -377,7 +377,7 @@
   },
   "Armour_HeavyDuty": {
     "fdId": null,
-    "fdname": "Armour_HeavyDuty",
+    "fdName": "Armour_HeavyDuty",
     "grades": {
       "1": {
         "components": {
@@ -536,7 +536,7 @@
   },
   "Armour_Kinetic": {
     "fdId": null,
-    "fdname": "Armour_Kinetic",
+    "fdName": "Armour_Kinetic",
     "grades": {
       "1": {
         "components": {
@@ -655,7 +655,7 @@
   },
   "Armour_Thermic": {
     "fdId": null,
-    "fdname": "Armour_Thermic",
+    "fdName": "Armour_Thermic",
     "grades": {
       "1": {
         "components": {
@@ -774,7 +774,7 @@
   },
   "Misc_LightWeight": {
     "fdId": null,
-    "fdname": "Misc_LightWeight",
+    "fdName": "Misc_LightWeight",
     "grades": {
       "1": {
         "components": {
@@ -882,7 +882,7 @@
   },
   "Misc_Reinforced": {
     "fdId": null,
-    "fdname": "Misc_Reinforced",
+    "fdName": "Misc_Reinforced",
     "grades": {
       "1": {
         "components": {
@@ -990,7 +990,7 @@
   },
   "Misc_Shielded": {
     "fdId": null,
-    "fdname": "Misc_Shielded",
+    "fdName": "Misc_Shielded",
     "grades": {
       "1": {
         "components": {
@@ -1098,7 +1098,7 @@
   },
   "Misc_ChaffCapacity": {
     "fdId": null,
-    "fdname": "Misc_ChaffCapacity",
+    "fdName": "Misc_ChaffCapacity",
     "grades": {
       "1": {
         "components": {
@@ -1131,7 +1131,7 @@
   },
   "CollectionLimpet_LightWeight": {
     "fdId": null,
-    "fdname": "CollectionLimpet_LightWeight",
+    "fdName": "CollectionLimpet_LightWeight",
     "grades": {
       "1": {
         "components": {
@@ -1229,7 +1229,7 @@
   },
   "CollectionLimpet_Reinforced": {
     "fdId": null,
-    "fdname": "CollectionLimpet_Reinforced",
+    "fdName": "CollectionLimpet_Reinforced",
     "grades": {
       "1": {
         "components": {
@@ -1327,7 +1327,7 @@
   },
   "CollectionLimpet_Shielded": {
     "fdId": null,
-    "fdname": "CollectionLimpet_Shielded",
+    "fdName": "CollectionLimpet_Shielded",
     "grades": {
       "1": {
         "components": {
@@ -1425,7 +1425,7 @@
   },
   "Engine_Dirty": {
     "fdId": null,
-    "fdname": "Engine_Dirty",
+    "fdName": "Engine_Dirty",
     "grades": {
       "1": {
         "components": {
@@ -1584,7 +1584,7 @@
   },
   "Engine_Reinforced": {
     "fdId": null,
-    "fdname": "Engine_Reinforced",
+    "fdName": "Engine_Reinforced",
     "grades": {
       "1": {
         "components": {
@@ -1703,7 +1703,7 @@
   },
   "Engine_Tuned": {
     "fdId": null,
-    "fdname": "Engine_Tuned",
+    "fdName": "Engine_Tuned",
     "grades": {
       "1": {
         "components": {
@@ -1854,7 +1854,7 @@
   },
   "FSD_FastBoot": {
     "fdId": null,
-    "fdname": "FSD_FastBoot",
+    "fdName": "FSD_FastBoot",
     "grades": {
       "1": {
         "components": {
@@ -1993,7 +1993,7 @@
   },
   "FSD_LongRange": {
     "fdId": null,
-    "fdname": "FSD_LongRange",
+    "fdName": "FSD_LongRange",
     "grades": {
       "1": {
         "components": {
@@ -2132,7 +2132,7 @@
   },
   "FSD_Shielded": {
     "fdId": null,
-    "fdname": "FSD_Shielded",
+    "fdName": "FSD_Shielded",
     "grades": {
       "1": {
         "components": {
@@ -2271,7 +2271,7 @@
   },
   "FSDinterdictor_Expanded": {
     "fdId": null,
-    "fdname": "FSDinterdictor_Expanded",
+    "fdName": "FSDinterdictor_Expanded",
     "grades": {
       "1": {
         "components": {
@@ -2390,7 +2390,7 @@
   },
   "FSDinterdictor_LongRange": {
     "fdId": null,
-    "fdname": "FSDinterdictor_LongRange",
+    "fdName": "FSDinterdictor_LongRange",
     "grades": {
       "1": {
         "components": {
@@ -2529,7 +2529,7 @@
   },
   "FuelScoop_Shielded": {
     "fdId": null,
-    "fdname": "FuelScoop_Shielded",
+    "fdName": "FuelScoop_Shielded",
     "grades": {
       "1": {
         "components": {
@@ -2627,7 +2627,7 @@
   },
   "FuelTransferLimpet_LightWeight": {
     "fdId": null,
-    "fdname": "FuelTransferLimpet_LightWeight",
+    "fdName": "FuelTransferLimpet_LightWeight",
     "grades": {
       "1": {
         "components": {
@@ -2725,7 +2725,7 @@
   },
   "FuelTransferLimpet_Reinforced": {
     "fdId": null,
-    "fdname": "FuelTransferLimpet_Reinforced",
+    "fdName": "FuelTransferLimpet_Reinforced",
     "grades": {
       "1": {
         "components": {
@@ -2823,7 +2823,7 @@
   },
   "FuelTransferLimpet_Shielded": {
     "fdId": null,
-    "fdname": "FuelTransferLimpet_Shielded",
+    "fdName": "FuelTransferLimpet_Shielded",
     "grades": {
       "1": {
         "components": {
@@ -2921,7 +2921,7 @@
   },
   "HatchBreakerLimpet_LightWeight": {
     "fdId": null,
-    "fdname": "HatchBreakerLimpet_LightWeight",
+    "fdName": "HatchBreakerLimpet_LightWeight",
     "grades": {
       "1": {
         "components": {
@@ -3019,7 +3019,7 @@
   },
   "HatchBreakerLimpet_Reinforced": {
     "fdId": null,
-    "fdname": "HatchBreakerLimpet_Reinforced",
+    "fdName": "HatchBreakerLimpet_Reinforced",
     "grades": {
       "1": {
         "components": {
@@ -3117,7 +3117,7 @@
   },
   "HatchBreakerLimpet_Shielded": {
     "fdId": null,
-    "fdname": "HatchBreakerLimpet_Shielded",
+    "fdName": "HatchBreakerLimpet_Shielded",
     "grades": {
       "1": {
         "components": {
@@ -3215,7 +3215,7 @@
   },
   "Misc_HeatSinkCapacity": {
     "fdId": null,
-    "fdname": "Misc_HeatSinkCapacity",
+    "fdName": "Misc_HeatSinkCapacity",
     "grades": {
       "1": {
         "components": {
@@ -3248,7 +3248,7 @@
   },
   "HullReinforcement_Advanced": {
     "fdId": null,
-    "fdname": "HullReinforcement_Advanced",
+    "fdName": "HullReinforcement_Advanced",
     "grades": {
       "1": {
         "components": {
@@ -3368,7 +3368,7 @@
   },
   "HullReinforcement_Explosive": {
     "fdId": null,
-    "fdname": "HullReinforcement_Explosive",
+    "fdName": "HullReinforcement_Explosive",
     "grades": {
       "1": {
         "components": {
@@ -3507,7 +3507,7 @@
     "name": "Blast resistant"
   },
   "HullReinforcement_HeavyDuty": {
-    "fdname": "HullReinforcement_HeavyDuty",
+    "fdName": "HullReinforcement_HeavyDuty",
     "fdId": null,
     "grades": {
       "1": {
@@ -3668,7 +3668,7 @@
   },
   "HullReinforcement_Kinetic": {
     "fdId": null,
-    "fdname": "HullReinforcement_Kinetic",
+    "fdName": "HullReinforcement_Kinetic",
     "grades": {
       "1": {
         "components": {
@@ -3808,7 +3808,7 @@
   },
   "HullReinforcement_Thermic": {
     "fdId": null,
-    "fdname": "HullReinforcement_Thermic",
+    "fdName": "HullReinforcement_Thermic",
     "grades": {
       "1": {
         "components": {
@@ -3948,7 +3948,7 @@
   },
   "LifeSupport_LightWeight": {
     "fdId": null,
-    "fdname": "LifeSupport_LightWeight",
+    "fdName": "LifeSupport_LightWeight",
     "grades": {
       "1": {
         "components": {
@@ -4046,7 +4046,7 @@
   },
   "LifeSupport_Reinforced": {
     "fdId": null,
-    "fdname": "LifeSupport_Reinforced",
+    "fdName": "LifeSupport_Reinforced",
     "grades": {
       "1": {
         "components": {
@@ -4144,7 +4144,7 @@
   },
   "LifeSupport_Shielded": {
     "fdId": null,
-    "fdname": "LifeSupport_Shielded",
+    "fdName": "LifeSupport_Shielded",
     "grades": {
       "1": {
         "components": {
@@ -4242,7 +4242,7 @@
   },
   "Misc_PointDefenseCapacity": {
     "fdId": null,
-    "fdname": "Misc_PointDefenseCapacity",
+    "fdName": "Misc_PointDefenseCapacity",
     "grades": {
       "1": {
         "components": {
@@ -4275,7 +4275,7 @@
   },
   "PowerDistributor_HighCapacity": {
     "fdId": null,
-    "fdname": "PowerDistributor_HighCapacity",
+    "fdName": "PowerDistributor_HighCapacity",
     "grades": {
       "1": {
         "components": {
@@ -4474,7 +4474,7 @@
   },
   "PowerDistributor_HighFrequency": {
     "fdId": null,
-    "fdname": "PowerDistributor_HighFrequency",
+    "fdName": "PowerDistributor_HighFrequency",
     "grades": {
       "1": {
         "components": {
@@ -4653,7 +4653,7 @@
   },
   "PowerDistributor_PriorityEngines": {
     "fdId": null,
-    "fdname": "PowerDistributor_PriorityEngines",
+    "fdName": "PowerDistributor_PriorityEngines",
     "grades": {
       "1": {
         "components": {
@@ -4832,7 +4832,7 @@
   },
   "PowerDistributor_PrioritySystems": {
     "fdId": null,
-    "fdname": "PowerDistributor_PrioritySystems",
+    "fdName": "PowerDistributor_PrioritySystems",
     "grades": {
       "1": {
         "components": {
@@ -5011,7 +5011,7 @@
   },
   "PowerDistributor_PriorityWeapons": {
     "fdId": null,
-    "fdname": "PowerDistributor_PriorityWeapons",
+    "fdName": "PowerDistributor_PriorityWeapons",
     "grades": {
       "1": {
         "components": {
@@ -5190,7 +5190,7 @@
   },
   "PowerDistributor_Shielded": {
     "fdId": null,
-    "fdname": "PowerDistributor_Shielded",
+    "fdName": "PowerDistributor_Shielded",
     "grades": {
       "1": {
         "components": {
@@ -5309,7 +5309,7 @@
   },
   "PowerPlant_Armoured": {
     "fdId": null,
-    "fdname": "PowerPlant_Armoured",
+    "fdName": "PowerPlant_Armoured",
     "grades": {
       "1": {
         "components": {
@@ -5447,7 +5447,7 @@
   },
   "PowerPlant_Boosted": {
     "fdId": null,
-    "fdname": "PowerPlant_Boosted",
+    "fdName": "PowerPlant_Boosted",
     "grades": {
       "1": {
         "components": {
@@ -5565,7 +5565,7 @@
   },
   "PowerPlant_Stealth": {
     "fdId": null,
-    "fdname": "PowerPlant_Stealth",
+    "fdName": "PowerPlant_Stealth",
     "grades": {
       "1": {
         "components": {
@@ -5683,7 +5683,7 @@
   },
   "ProspectingLimpet_LightWeight": {
     "fdId": null,
-    "fdname": "ProspectingLimpet_LightWeight",
+    "fdName": "ProspectingLimpet_LightWeight",
     "grades": {
       "1": {
         "components": {
@@ -5781,7 +5781,7 @@
   },
   "ProspectingLimpet_Reinforced": {
     "fdId": null,
-    "fdname": "ProspectingLimpet_Reinforced",
+    "fdName": "ProspectingLimpet_Reinforced",
     "grades": {
       "1": {
         "components": {
@@ -5879,7 +5879,7 @@
   },
   "ProspectingLimpet_Shielded": {
     "fdId": null,
-    "fdname": "ProspectingLimpet_Shielded",
+    "fdName": "ProspectingLimpet_Shielded",
     "grades": {
       "1": {
         "components": {
@@ -5977,7 +5977,7 @@
   },
   "Refineries_Shielded": {
     "fdId": null,
-    "fdname": "Refineries_Shielded",
+    "fdName": "Refineries_Shielded",
     "grades": {
       "1": {
         "components": {
@@ -6075,7 +6075,7 @@
   },
   "Sensor_FastScan": {
     "fdId": null,
-    "fdname": "Sensor_FastScan",
+    "fdName": "Sensor_FastScan",
     "grades": {
       "1": {
         "components": {
@@ -6198,7 +6198,7 @@
   },
   "Scanner_LongRange": {
     "fdId": null,
-    "fdname": "Scanner_LongRange",
+    "fdName": "Scanner_LongRange",
     "grades": {
       "1": {
         "components": {
@@ -6321,7 +6321,7 @@
   },
   "Scanner_WideAngle": {
     "fdId": null,
-    "fdname": "Scanner_WideAngle",
+    "fdName": "Scanner_WideAngle",
     "grades": {
       "1": {
         "components": {
@@ -6444,7 +6444,7 @@
   },
   "Sensor_LightWeight": {
     "fdId": null,
-    "fdname": "Sensor_LightWeight",
+    "fdName": "Sensor_LightWeight",
     "grades": {
       "1": {
         "components": {
@@ -6562,7 +6562,7 @@
   },
   "Sensor_LongRange": {
     "fdId": null,
-    "fdname": "Sensor_LongRange",
+    "fdName": "Sensor_LongRange",
     "grades": {
       "1": {
         "components": {
@@ -6680,7 +6680,7 @@
   },
   "Sensor_WideAngle": {
     "fdId": null,
-    "fdname": "Sensor_WideAngle",
+    "fdName": "Sensor_WideAngle",
     "grades": {
       "1": {
         "components": {
@@ -6798,7 +6798,7 @@
   },
   "Sensor_Expanded": {
     "fdId": null,
-    "fdname": "Sensor_Expanded",
+    "fdName": "Sensor_Expanded",
     "grades": {
       "1": {
         "components": {
@@ -6897,7 +6897,7 @@
   },
   "ShieldBooster_Explosive": {
     "fdId": null,
-    "fdname": "ShieldBooster_Explosive",
+    "fdName": "ShieldBooster_Explosive",
     "grades": {
       "1": {
         "components": {
@@ -7015,7 +7015,7 @@
   },
   "ShieldBooster_HeavyDuty": {
     "fdId": null,
-    "fdname": "ShieldBooster_HeavyDuty",
+    "fdName": "ShieldBooster_HeavyDuty",
     "grades": {
       "1": {
         "components": {
@@ -7153,7 +7153,7 @@
   },
   "ShieldBooster_Kinetic": {
     "fdId": null,
-    "fdname": "ShieldBooster_Kinetic",
+    "fdName": "ShieldBooster_Kinetic",
     "grades": {
       "1": {
         "components": {
@@ -7271,7 +7271,7 @@
   },
   "ShieldBooster_Resistive": {
     "fdId": null,
-    "fdname": "ShieldBooster_Resistive",
+    "fdName": "ShieldBooster_Resistive",
     "grades": {
       "1": {
         "components": {
@@ -7429,7 +7429,7 @@
   },
   "ShieldBooster_Thermic": {
     "fdId": null,
-    "fdname": "ShieldBooster_Thermic",
+    "fdName": "ShieldBooster_Thermic",
     "grades": {
       "1": {
         "components": {
@@ -7547,7 +7547,7 @@
   },
   "ShieldCellBank_Rapid": {
     "fdId": null,
-    "fdname": "ShieldCellBank_Rapid",
+    "fdName": "ShieldCellBank_Rapid",
     "grades": {
       "1": {
         "components": {
@@ -7660,7 +7660,7 @@
   },
   "ShieldCellBank_Specialised": {
     "fdId": null,
-    "fdname": "ShieldCellBank_Specialised",
+    "fdName": "ShieldCellBank_Specialised",
     "grades": {
       "1": {
         "components": {
@@ -7789,7 +7789,7 @@
   },
   "ShieldGenerator_Kinetic": {
     "fdId": null,
-    "fdname": "ShieldGenerator_Kinetic",
+    "fdName": "ShieldGenerator_Kinetic",
     "grades": {
       "1": {
         "components": {
@@ -7908,7 +7908,7 @@
   },
   "ShieldGenerator_Optimised": {
     "fdId": null,
-    "fdname": "ShieldGenerator_Optimised",
+    "fdName": "ShieldGenerator_Optimised",
     "grades": {
       "1": {
         "components": {
@@ -8067,7 +8067,7 @@
   },
   "ShieldGenerator_Reinforced": {
     "fdId": null,
-    "fdname": "ShieldGenerator_Reinforced",
+    "fdName": "ShieldGenerator_Reinforced",
     "grades": {
       "1": {
         "components": {
@@ -8246,7 +8246,7 @@
   },
   "ShieldGenerator_Thermic": {
     "fdId": null,
-    "fdname": "ShieldGenerator_Thermic",
+    "fdName": "ShieldGenerator_Thermic",
     "grades": {
       "1": {
         "components": {
@@ -8365,7 +8365,7 @@
   },
   "Weapon_DoubleShot": {
     "fdId": null,
-    "fdname": "Weapon_DoubleShot",
+    "fdName": "Weapon_DoubleShot",
     "grades": {
       "1": {
         "components": {
@@ -8503,7 +8503,7 @@
   },
   "Weapon_Efficient": {
     "fdId": null,
-    "fdname": "Weapon_Efficient",
+    "fdName": "Weapon_Efficient",
     "grades": {
       "1": {
         "components": {
@@ -8633,7 +8633,7 @@
   },
   "Weapon_Focused": {
     "fdId": null,
-    "fdname": "Weapon_Focused",
+    "fdName": "Weapon_Focused",
     "grades": {
       "1": {
         "components": {
@@ -8791,7 +8791,7 @@
   },
   "Weapon_HighCapacity": {
     "fdId": null,
-    "fdname": "Weapon_HighCapacity",
+    "fdName": "Weapon_HighCapacity",
     "grades": {
       "1": {
         "components": {
@@ -8949,7 +8949,7 @@
   },
   "Weapon_LightWeight": {
     "fdId": null,
-    "fdname": "Weapon_LightWeight",
+    "fdName": "Weapon_LightWeight",
     "grades": {
       "1": {
         "components": {
@@ -9079,7 +9079,7 @@
   },
   "Weapon_LongRange": {
     "fdId": null,
-    "fdname": "Weapon_LongRange",
+    "fdName": "Weapon_LongRange",
     "grades": {
       "1": {
         "components": {
@@ -9237,7 +9237,7 @@
   },
   "MC_Overcharged": {
     "fdId": null,
-    "fdname": "Weapon_Overcharged",
+    "fdName": "Weapon_Overcharged",
     "grades": {
       "1": {
         "components": {
@@ -9375,7 +9375,7 @@
   },
   "Weapon_Overcharged": {
     "fdId": null,
-    "fdname": "Weapon_Overcharged",
+    "fdName": "Weapon_Overcharged",
     "grades": {
       "1": {
         "components": {
@@ -9493,7 +9493,7 @@
   },
   "Weapon_RapidFire": {
     "fdId": null,
-    "fdname": "Weapon_RapidFire",
+    "fdName": "Weapon_RapidFire",
     "grades": {
       "1": {
         "components": {
@@ -9647,7 +9647,7 @@
   },
   "Weapon_ShortRange": {
     "fdId": null,
-    "fdname": "Weapon_ShortRange",
+    "fdName": "Weapon_ShortRange",
     "grades": {
       "1": {
         "components": {
@@ -9761,7 +9761,7 @@
   },
   "Weapon_Sturdy": {
     "fdId": null,
-    "fdname": "Weapon_Sturdy",
+    "fdName": "Weapon_Sturdy",
     "grades": {
       "1": {
         "components": {
@@ -9899,7 +9899,7 @@
   },
   "CargoRack_IncreasedCapacity": {
     "fdId": null,
-    "fdname": "CargoRack_IncreasedCapacity",
+    "fdName": "CargoRack_IncreasedCapacity",
     "grades": {
       "5": {
         "components": {
@@ -9921,7 +9921,7 @@
   },
   "Weapon_PlasmaConversion": {
     "fdId": null,
-    "fdname": "Weapon_PlasmaConversion",
+    "fdName": "Weapon_PlasmaConversion",
     "grades": {
       "1": {
         "components": {
@@ -10048,7 +10048,7 @@
   },
   "FuelScoop_ScoopRateEnhanced": {
     "fdId": null,
-    "fdname": "FuelScoop_ScoopRateEnhanced",
+    "fdName": "FuelScoop_ScoopRateEnhanced",
     "grades": {
       "1": {
         "components": {
@@ -10154,7 +10154,7 @@
   },
   "Weapon_EnduringFeedback": {
     "fdId": null,
-    "fdname": "Weapon_EnduringFeedback",
+    "fdName": "Weapon_EnduringFeedback",
     "grades": {
       "1": {
         "components": {},
@@ -10259,7 +10259,7 @@
   },
   "Weapon_FarReaching": {
     "fdId": null,
-    "fdname": "Weapon_FarReaching",
+    "fdName": "Weapon_FarReaching",
     "grades": {
       "1": {
         "components": {},
@@ -10354,7 +10354,7 @@
   },
   "Weapon_LongRangeMiningLaser": {
     "fdId": null,
-    "fdname": "Weapon_LongRangeMiningLaser",
+    "fdName": "Weapon_LongRangeMiningLaser",
     "grades": {
       "1": {
         "components": {},
@@ -10450,7 +10450,7 @@
   },
   "Weapon_DoubleScreaming": {
     "fdId": null,
-    "fdname": "Weapon_DoubleScreaming",
+    "fdName": "Weapon_DoubleScreaming",
     "grades": {
       "1": {
         "components": {},
@@ -10549,7 +10549,7 @@
   },
   "Weapon_RapidPhase": {
     "fdId": null,
-    "fdname": "Weapon_RapidPhase",
+    "fdName": "Weapon_RapidPhase",
     "grades": {
       "1": {
         "components": {},
@@ -10648,7 +10648,7 @@
   },
   "Weapon_LockdownSeeker": {
     "fdId": null,
-    "fdname": "Weapon_LockdownSeeker",
+    "fdName": "Weapon_LockdownSeeker",
     "grades": {
       "1": {
         "components": {},
@@ -10754,7 +10754,7 @@
   },
   "Weapon_HighYieldEnzyme": {
     "fdId": null,
-    "fdname": "Weapon_HighYieldEnzyme",
+    "fdName": "Weapon_HighYieldEnzyme",
     "grades": {
       "1": {
         "components": {},
@@ -10834,7 +10834,7 @@
   },
   "Weapon_LightweightThermalSeeker": {
     "fdId": null,
-    "fdname": "Weapon_LightweightThermalSeeker",
+    "fdName": "Weapon_LightweightThermalSeeker",
     "grades": {
       "1": {
         "components": {},
@@ -10930,7 +10930,7 @@
   },
   "Weapon_DragSeeker": {
     "fdId": null,
-    "fdname": "Weapon_DragSeeker",
+    "fdName": "Weapon_DragSeeker",
     "grades": {
       "1": {
         "components": {},
@@ -11021,7 +11021,7 @@
   },
   "PowerDistributor_SupportFocused": {
     "fdId": null,
-    "fdname": "PowerDistributor_SupportFocused",
+    "fdName": "PowerDistributor_SupportFocused",
     "grades": {
       "1": {
         "components": {},
@@ -11112,7 +11112,7 @@
   },
   "PowerDistributor_Balanced": {
     "fdId": null,
-    "fdname": "PowerDistributor_Balanced",
+    "fdName": "PowerDistributor_Balanced",
     "grades": {
       "1": {
         "components": {},
@@ -11218,7 +11218,7 @@
   },
   "CargoRack_Extended": {
     "fdId": null,
-    "fdname": "CargoRack_Extended",
+    "fdName": "CargoRack_Extended",
     "grades": {
       "1": {
         "components": {},
@@ -11284,7 +11284,7 @@
   },
   "Sensor_LongRangeDSS": {
     "fdId": null,
-    "fdname": "Sensor_LongRangeDSS",
+    "fdName": "Sensor_LongRangeDSS",
     "grades": {
       "1": {
         "components": {},
@@ -11350,7 +11350,7 @@
   },
   "MRP_HeavyDuty": {
     "fdId": null,
-    "fdname": "MRP_HeavyDuty",
+    "fdName": "MRP_HeavyDuty",
     "grades": {
       "1": {
         "components": {},
@@ -11426,7 +11426,7 @@
   },
   "Weapon_OverloadedBeam": {
     "fdId": null,
-    "fdname": "Weapon_OverloadedBeam",
+    "fdName": "Weapon_OverloadedBeam",
     "grades": {
       "1": {
         "components": {},
@@ -11512,7 +11512,7 @@
   },
   "Weapon_Regenerative": {
     "fdId": null,
-    "fdname": "Weapon_Regenerative",
+    "fdName": "Weapon_Regenerative",
     "grades": {
       "1": {
         "components": {},
@@ -11603,7 +11603,7 @@
   },
   "Weapon_ForceImpact": {
     "fdId": null,
-    "fdname": "Weapon_ForceImpact",
+    "fdName": "Weapon_ForceImpact",
     "grades": {
       "1": {
         "components": {},
