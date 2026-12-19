@@ -376,7 +376,7 @@
     "name": "Blast resistant"
   },
   "Armour_HeavyDuty": {
-    "fdId": null,
+    "fdId": 128673644,
     "fdName": "Armour_HeavyDuty",
     "grades": {
       "1": {
@@ -773,7 +773,7 @@
     "name": "Thermal resistant"
   },
   "Misc_LightWeight": {
-    "fdId": null,
+    "fdId": 128731475,
     "fdName": "Misc_LightWeight",
     "grades": {
       "1": {
@@ -1702,7 +1702,7 @@
     "name": "Reinforced"
   },
   "Engine_Tuned": {
-    "fdId": null,
+    "fdId": 128673669,
     "fdName": "Engine_Tuned",
     "grades": {
       "1": {
@@ -1992,7 +1992,7 @@
     "name": "Faster boot sequence"
   },
   "FSD_LongRange": {
-    "fdId": null,
+    "fdId": 128673694,
     "fdName": "FSD_LongRange",
     "grades": {
       "1": {
@@ -3667,7 +3667,7 @@
     "name": "Heavy duty"
   },
   "HullReinforcement_Kinetic": {
-    "fdId": null,
+    "fdId": 128673724,
     "fdName": "HullReinforcement_Kinetic",
     "grades": {
       "1": {
@@ -4473,7 +4473,7 @@
     "name": "High charge capacity"
   },
   "PowerDistributor_HighFrequency": {
-    "fdId": null,
+    "fdId": 128673737,
     "fdName": "PowerDistributor_HighFrequency",
     "grades": {
       "1": {
@@ -4652,7 +4652,7 @@
     "name": "Charge enhanced"
   },
   "PowerDistributor_PriorityEngines": {
-    "fdId": null,
+    "fdId": 128673744,
     "fdName": "PowerDistributor_PriorityEngines",
     "grades": {
       "1": {
@@ -5446,7 +5446,7 @@
     "name": "Armoured"
   },
   "PowerPlant_Boosted": {
-    "fdId": null,
+    "fdId": 128673769,
     "fdName": "PowerPlant_Boosted",
     "grades": {
       "1": {
@@ -5564,7 +5564,7 @@
     "name": "Overcharged"
   },
   "PowerPlant_Stealth": {
-    "fdId": null,
+    "fdId": 128673774,
     "fdName": "PowerPlant_Stealth",
     "grades": {
       "1": {
@@ -6197,7 +6197,7 @@
     "name": "Fast scan"
   },
   "Scanner_LongRange": {
-    "fdId": null,
+    "fdId": 128740096,
     "fdName": "Scanner_LongRange",
     "grades": {
       "1": {
@@ -6443,7 +6443,7 @@
     "name": "Wide angle"
   },
   "Sensor_LightWeight": {
-    "fdId": null,
+    "fdId": 128740673,
     "fdName": "Sensor_LightWeight",
     "grades": {
       "1": {
@@ -6561,7 +6561,7 @@
     "name": "Lightweight"
   },
   "Sensor_LongRange": {
-    "fdId": null,
+    "fdId": 128740136,
     "fdName": "Sensor_LongRange",
     "grades": {
       "1": {
@@ -6797,7 +6797,7 @@
     "name": "Wide angle"
   },
   "Sensor_Expanded": {
-    "fdId": null,
+    "fdId": 128740151,
     "fdName": "Sensor_Expanded",
     "grades": {
       "1": {
@@ -7270,7 +7270,7 @@
     "name": "Kinetic resistant"
   },
   "ShieldBooster_Resistive": {
-    "fdId": null,
+    "fdId": 128673791,
     "fdName": "ShieldBooster_Resistive",
     "grades": {
       "1": {
@@ -7907,7 +7907,7 @@
     "name": "Kinetic resistant"
   },
   "ShieldGenerator_Optimised": {
-    "fdId": null,
+    "fdId": 128673829,
     "fdName": "ShieldGenerator_Optimised",
     "grades": {
       "1": {
@@ -8066,7 +8066,7 @@
     "name": "Enhanced low power"
   },
   "ShieldGenerator_Reinforced": {
-    "fdId": null,
+    "fdId": 128673838,
     "fdName": "ShieldGenerator_Reinforced",
     "grades": {
       "1": {
@@ -9236,7 +9236,7 @@
     "name": "Long range"
   },
   "MC_Overcharged": {
-    "fdId": null,
+    "fdId": 128673504,
     "fdName": "Weapon_Overcharged",
     "grades": {
       "1": {
