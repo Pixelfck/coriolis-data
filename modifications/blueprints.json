@@ -3948,7 +3948,7 @@
   },
   "LifeSupport_LightWeight": {
     "fdId": null,
-    "fdName": "LifeSupport_LightWeight",
+    "fdName": "Misc_LightWeight",
     "grades": {
       "1": {
         "components": {
